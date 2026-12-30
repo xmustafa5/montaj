@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Speech to timed words, on this computer: tools/transcribe VIDEO INFO.json [--lang ar]
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export HF_HUB_OFFLINE="${HF_HUB_OFFLINE-1}"  # the model is already here; nothing is asked of the network
+exec "$root/.venv/bin/python" "$root/tools/transcribe.py" "$@"

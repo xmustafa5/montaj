@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Runs the montage studio script with the project's Python (numpy lives there).
+#   tools/studio prepare|pauses|render|map|sheet ...
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec "$root/.venv/bin/python" "$root/skills/montaj/scripts/studio.py" "$@"
