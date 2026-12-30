@@ -1,0 +1,13 @@
+# your videos, your media and the page's data stay on your computer
+clips/*
+!clips/.gitkeep
+library/*/*
+!library/*/.gitkeep
+studio/data/
+
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.claude/settings.local.json
+.DS_Store
