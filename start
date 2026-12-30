@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Opens the montage studio at http://localhost:4310
+root="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+exec "$root/.venv/bin/python" "$root/studio/server.py" --open "$@"
