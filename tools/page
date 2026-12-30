@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Claude's side of the local studio page: tools/page --help
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec "$root/.venv/bin/python" "$root/studio/cli.py" "$@"
